@@ -40,3 +40,4 @@ K3・K6〜K8 は 2026-12-24 に Claude が決めた作業上の規則で、変�
 
 - 2026-12-24: 新設。7400SeriesStructure の記号の生成器と 4000SeriesStructure の図の生成器・照合を写し、マルチエミッタの入力（2・3・8）と 5 入力 NAND の記号、NPN のスイッチとしての模擬、集積素子数の照合を足した。5 図すべてが `scripts/verify_logic.py` で 0 failure。
 - 2026-12-24: README の概要の図 3 枚を Claude Design で作り、`docs/design/images/` に入れた。編集元と図の約束は [`docs/design/images/README.md`](design/images/README.md)。
+- 2026-12-25: README を 7400SeriesStructure・4000SeriesStructure と同じ章立てにそろえた（図の例、入口の表、索引の読み分け、現在の内容、出典について、KiCad ライブラリの扱い）。概要の図 `index_marks.png` と `figure_pipeline.png` を足した。
