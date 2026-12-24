@@ -1,0 +1,11 @@
+.[tT]emp/
+.[pP]rivate/
+*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+**/__pycache__/
+*.pyc
+.DS_Store
+
