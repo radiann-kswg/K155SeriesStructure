@@ -12,9 +12,10 @@
 | `repo_map.png` | K155Map | `parts/` が型番から `families/`（トランジスタレベル）と `patterns/`（ゲートレベル）へ案内する。74 系と同じ構造は 7400SeriesStructure、ピン配置などは K155SeriesCollection | `README.md` 冒頭、`docs/DECISIONS.md` K2〜K4・K7 |
 | `discharge_forms.png` | K155Discharge | 下側の出力トランジスタを切る回路。抵抗 1 本の形（2 入力 NAND）と、トランジスタを使う形（К155ЛА2）。要点だけの略図 | `families/ttl_k155/README.md` |
 | `reading_guide.png` | K155Reading | 回路図の記号と約束 9 つと、読む順番 | `families/` と `patterns/` の各 README |
+| `index_marks.png` | K155Marks | 型番の索引の欄の読み分け。「この資料」がある（確かめた）、「74 系の構造」だけがある（未照合）、どちらも空（案内なし）。3 行は索引からの例 | `parts/README.md` |
+| `figure_pipeline.png` | K155Pipeline | 図の定義とシンボルから `.kicad_sch` と SVG を作り、`verify_logic.py` で確かめる流れ。比べるのは、トランジスタの図の接続、ゲートの図の動作、集積素子数、ERC | `scripts/`、`AGENTS.md` |
 
-
-書き出し: 2026-12-24。
+書き出し: 2026-12-24（`index_marks.png`・`figure_pipeline.png` は 2026-12-25）。
 
 ## 図の約束
 
