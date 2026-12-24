@@ -45,6 +45,7 @@ scripts/figures_gates.py  ゲートレベルの図の定義と、期待する動
 scripts/export_svg.py   全 .kicad_sch → svg/ を再生成
 scripts/verify_logic.py 生成した図が意図どおりの回路かを検証（論理の模擬・接続照合・素子数・ERC）
 docs/DECISIONS.md       設計上の決定事項と残りの範囲（変えるときはここを更新）
+docs/design/images/     README の概要の図（PNG）。回路の図ではなく、Claude Design で作図して書き出す。下の「図（KiCAD）のルール」の対象外
 ```
 
 `families/` のディレクトリ名は `ttl_k155`・`ttl_k131`・`ttl_k555` のように、ラテン転写のシリーズ番号で書く。`scripts/` と `lib/` は 4000SeriesStructure と 7400SeriesStructure から写したもの（2026-12-24）。生成器を直すときはこのリポジトリの写しを直し、元へ戻すかはその都度決める。

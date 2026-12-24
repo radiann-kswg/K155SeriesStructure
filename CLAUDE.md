@@ -7,3 +7,4 @@
 Claude 向け補足（共通の指示は `AGENTS.md` にだけ書く。ここには Claude の道具でしか通じないことだけを書く）:
 
 - 原図の目視は、PDF のページを画像にして Read で開いて行う。描いた図の仕上がりも、SVG を PNG にして Read で開いて確かめる。
+- README の概要の図（`docs/design/images/`）の編集元は Claude Design のキャンバス「K155SeriesStructure README 図解」（https://claude.ai/artifact/XiuXBNhUsPimesZRMkRBZ6）。図の一覧と約束は `docs/design/images/README.md`。図の見た目には `emil-design-eng` スキルを使い、仕上がりは PNG を Read で開いて目で確かめる。
